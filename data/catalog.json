@@ -97,6 +97,7 @@
      "name": "Haze Blue",
      "hex": "#9fb2d9",
      "images": [
+      "assets/p/DWX008/pa-haze-blue",
       "assets/p/DWX008/haze-blue-0"
      ]
     },
@@ -104,6 +105,7 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
+      "assets/p/DWX008/dk-black",
       "assets/p/DWX008/black-0",
       "assets/p/DWX008/black-1"
      ]
@@ -142,22 +144,18 @@
      "name": "Dark Coffee Brown",
      "hex": "#6b4632",
      "images": [
+      "assets/p/DCX011/tr-dark-coffee-brown",
       "assets/p/DCX011/dark-coffee-brown-0",
-      "assets/p/DCX011/dark-coffee-brown-1",
-      "assets/p/DCX011/dark-coffee-brown-2",
-      "assets/p/DCX011/dark-coffee-brown-3",
-      "assets/p/DCX011/dark-coffee-brown-4"
+      "assets/p/DCX011/dark-coffee-brown-1"
      ]
     },
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
+      "assets/p/DCX011/tr-black",
       "assets/p/DCX011/black-0",
-      "assets/p/DCX011/black-1",
-      "assets/p/DCX011/black-2",
-      "assets/p/DCX011/black-3",
-      "assets/p/DCX011/black-4"
+      "assets/p/DCX011/black-1"
      ]
     }
    ],
@@ -193,11 +191,9 @@
      "name": "Pure Blue Black",
      "hex": "#2b2f36",
      "images": [
+      "assets/p/D19037/dk-pure-blue-black",
       "assets/p/D19037/pure-blue-black-0",
-      "assets/p/D19037/pure-blue-black-1",
-      "assets/p/D19037/pure-blue-black-2",
-      "assets/p/D19037/pure-blue-black-3",
-      "assets/p/D19037/pure-blue-black-4"
+      "assets/p/D19037/pure-blue-black-1"
      ]
     },
     {
@@ -248,7 +244,7 @@
      "name": "Cement Blue",
      "hex": "#8fa6c4",
      "images": [
-      "assets/p/D19108/rh-cement-blue",
+      "assets/p/D19108/yg-cement-blue",
       "assets/p/D19108/cement-blue-0"
      ]
     }
@@ -287,28 +283,27 @@
      "name": "Frosted Cyan",
      "hex": "#8fb3bf",
      "images": [
+      "assets/p/DT050/pa-frosted-cyan",
       "assets/p/DT050/frosted-cyan-0",
-      "assets/p/DT050/frosted-cyan-1",
-      "assets/p/DT050/frosted-cyan-2",
-      "assets/p/DT050/frosted-cyan-3"
+      "assets/p/DT050/frosted-cyan-1"
      ]
     },
     {
      "name": "Shimmer Blue",
      "hex": "#b9d3f0",
      "images": [
+      "assets/p/DT050/pa-shimmer-blue",
       "assets/p/DT050/shimmer-blue-0",
-      "assets/p/DT050/shimmer-blue-1",
-      "assets/p/DT050/shimmer-blue-2"
+      "assets/p/DT050/shimmer-blue-1"
      ]
     },
     {
      "name": "Shimmer Purple",
      "hex": "#c9a6d6",
      "images": [
+      "assets/p/DT050/pa-shimmer-purple",
       "assets/p/DT050/shimmer-purple-0",
-      "assets/p/DT050/shimmer-purple-1",
-      "assets/p/DT050/shimmer-purple-2"
+      "assets/p/DT050/shimmer-purple-1"
      ]
     }
    ],
@@ -404,24 +399,25 @@
      "name": "Vivid Magenta",
      "hex": "#e0186e",
      "images": [
+      "assets/p/DW002/dk-vivid-magenta",
       "assets/p/DW002/vivid-magenta-0",
-      "assets/p/DW002/vivid-magenta-1",
-      "assets/p/DW002/vivid-magenta-2"
+      "assets/p/DW002/vivid-magenta-1"
      ]
     },
     {
      "name": "Teal",
      "hex": "#2e7d7d",
      "images": [
+      "assets/p/DW002/dk-teal",
       "assets/p/DW002/teal-0",
-      "assets/p/DW002/teal-1",
-      "assets/p/DW002/teal-2"
+      "assets/p/DW002/teal-1"
      ]
     },
     {
      "name": "Cool Blue",
      "hex": "#86d0ec",
      "images": [
+      "assets/p/DW002/pa-cool-blue",
       "assets/p/DW002/cool-blue-0",
       "assets/p/DW002/cool-blue-1"
      ]
@@ -430,10 +426,9 @@
      "name": "Azure Blue",
      "hex": "#3a45b8",
      "images": [
+      "assets/p/DW002/dk-azure-blue",
       "assets/p/DW002/azure-blue-0",
-      "assets/p/DW002/azure-blue-1",
-      "assets/p/DW002/azure-blue-2",
-      "assets/p/DW002/azure-blue-3"
+      "assets/p/DW002/azure-blue-1"
      ]
     }
    ],
@@ -468,9 +463,9 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
+      "assets/p/DW346/pa-black",
       "assets/p/DW346/black-1",
-      "assets/p/DW346/black-3",
-      "assets/p/DW346/black-4"
+      "assets/p/DW346/black-3"
      ]
     }
    ],
@@ -507,28 +502,27 @@
      "name": "Pearl White",
      "hex": "#efece4",
      "images": [
+      "assets/p/S2088/pa-pearl-white",
       "assets/p/S2088/pearl-white-0",
-      "assets/p/S2088/pearl-white-1",
-      "assets/p/S2088/pearl-white-2",
-      "assets/p/S2088/pearl-white-3"
+      "assets/p/S2088/pearl-white-1"
      ]
     },
     {
      "name": "Belgian Blue",
      "hex": "#6f8ea8",
      "images": [
+      "assets/p/S2088/tr-belgian-blue",
       "assets/p/S2088/belgian-blue-0",
-      "assets/p/S2088/belgian-blue-1",
-      "assets/p/S2088/belgian-blue-2"
+      "assets/p/S2088/belgian-blue-1"
      ]
     },
     {
      "name": "Nomad Grey",
      "hex": "#7a7268",
      "images": [
+      "assets/p/S2088/tr-nomad-grey",
       "assets/p/S2088/nomad-grey-0",
-      "assets/p/S2088/nomad-grey-1",
-      "assets/p/S2088/nomad-grey-2"
+      "assets/p/S2088/nomad-grey-1"
      ]
     }
    ],
@@ -566,42 +560,36 @@
      "name": "Sinatra Blue",
      "hex": "#6fb1ea",
      "images": [
+      "assets/p/S2037/pa-sinatra-blue",
       "assets/p/S2037/sinatra-blue-0",
-      "assets/p/S2037/sinatra-blue-1",
-      "assets/p/S2037/sinatra-blue-2",
-      "assets/p/S2037/sinatra-blue-3",
-      "assets/p/S2037/sinatra-blue-4"
+      "assets/p/S2037/sinatra-blue-1"
      ]
     },
     {
      "name": "Moss Green",
      "hex": "#6b6a4c",
      "images": [
+      "assets/p/S2037/dk-moss-green",
       "assets/p/S2037/moss-green-0",
-      "assets/p/S2037/moss-green-1",
-      "assets/p/S2037/moss-green-2",
-      "assets/p/S2037/moss-green-3",
-      "assets/p/S2037/moss-green-4"
+      "assets/p/S2037/moss-green-1"
      ]
     },
     {
      "name": "Pottery Grey",
      "hex": "#a39582",
      "images": [
+      "assets/p/S2037/dk-pottery-grey",
       "assets/p/S2037/pottery-grey-0",
-      "assets/p/S2037/pottery-grey-1",
-      "assets/p/S2037/pottery-grey-2",
-      "assets/p/S2037/pottery-grey-3",
-      "assets/p/S2037/pottery-grey-4"
+      "assets/p/S2037/pottery-grey-1"
      ]
     },
     {
      "name": "Graphite Grey",
      "hex": "#3a3d3b",
      "images": [
+      "assets/p/S2037/dk-graphite-grey",
       "assets/p/S2037/graphite-grey-1",
-      "assets/p/S2037/graphite-grey-2",
-      "assets/p/S2037/graphite-grey-3"
+      "assets/p/S2037/graphite-grey-2"
      ]
     }
    ],
@@ -638,30 +626,27 @@
      "name": "White / Black",
      "hex": "#f4f2ee",
      "images": [
+      "assets/p/D25055/pa-white-black",
       "assets/p/D25055/white-black-0",
-      "assets/p/D25055/white-black-1",
-      "assets/p/D25055/white-black-2",
-      "assets/p/D25055/white-black-3"
+      "assets/p/D25055/white-black-1"
      ]
     },
     {
      "name": "Roasted Brown / White",
      "hex": "#6e4430",
      "images": [
+      "assets/p/D25055/tr-roasted-brown-white",
       "assets/p/D25055/roasted-brown-white-0",
-      "assets/p/D25055/roasted-brown-white-1",
-      "assets/p/D25055/roasted-brown-white-2",
-      "assets/p/D25055/roasted-brown-white-3"
+      "assets/p/D25055/roasted-brown-white-1"
      ]
     },
     {
      "name": "Sinatra Blue / White",
      "hex": "#7fb6ea",
      "images": [
+      "assets/p/D25055/pa-sinatra-blue-white",
       "assets/p/D25055/sinatra-blue-white-0",
-      "assets/p/D25055/sinatra-blue-white-1",
-      "assets/p/D25055/sinatra-blue-white-2",
-      "assets/p/D25055/sinatra-blue-white-3"
+      "assets/p/D25055/sinatra-blue-white-1"
      ]
     }
    ],
