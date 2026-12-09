@@ -99,21 +99,14 @@
      "images": [
       "assets/look/DWX008",
       "assets/p/DWX008/dragon-fruit-pink-0",
-      "assets/p/DWX008/dragon-fruit-pink-1",
-      "assets/p/DWX008/dragon-fruit-pink-2",
-      "assets/p/DWX008/dragon-fruit-pink-3",
-      "assets/p/DWX008/dragon-fruit-pink-4"
+      "assets/p/DWX008/dragon-fruit-pink-1"
      ]
     },
     {
      "name": "Haze Blue",
      "hex": "#9fb2d9",
      "images": [
-      "assets/p/DWX008/haze-blue-0",
-      "assets/p/DWX008/haze-blue-1",
-      "assets/p/DWX008/haze-blue-2",
-      "assets/p/DWX008/haze-blue-3",
-      "assets/p/DWX008/haze-blue-4"
+      "assets/p/DWX008/haze-blue-0"
      ]
     },
     {
@@ -121,10 +114,7 @@
      "hex": "#141414",
      "images": [
       "assets/p/DWX008/black-0",
-      "assets/p/DWX008/black-1",
-      "assets/p/DWX008/black-2",
-      "assets/p/DWX008/black-3",
-      "assets/p/DWX008/black-4"
+      "assets/p/DWX008/black-1"
      ]
     }
    ],
@@ -304,8 +294,7 @@
       "assets/look/DT050",
       "assets/p/DT050/ink-jade-green-0",
       "assets/p/DT050/ink-jade-green-1",
-      "assets/p/DT050/ink-jade-green-2",
-      "assets/p/DT050/ink-jade-green-3"
+      "assets/p/DT050/ink-jade-green-2"
      ]
     },
     {
@@ -372,7 +361,6 @@
      "hex": "#8fb3cf",
      "images": [
       "assets/p/DT169/water-blue-grey-0",
-      "assets/p/DT169/water-blue-grey-1",
       "assets/p/DT169/water-blue-grey-2",
       "assets/p/DT169/water-blue-grey-3",
       "assets/p/DT169/water-blue-grey-4"
@@ -431,8 +419,7 @@
      "images": [
       "assets/look/DW002",
       "assets/p/DW002/black-0",
-      "assets/p/DW002/black-1",
-      "assets/p/DW002/black-2"
+      "assets/p/DW002/black-1"
      ]
     },
     {
@@ -458,8 +445,7 @@
      "hex": "#86d0ec",
      "images": [
       "assets/p/DW002/cool-blue-0",
-      "assets/p/DW002/cool-blue-1",
-      "assets/p/DW002/cool-blue-2"
+      "assets/p/DW002/cool-blue-1"
      ]
     },
     {
@@ -496,10 +482,8 @@
      "images": [
       "assets/look/DW346",
       "assets/p/DW346/white-0",
-      "assets/p/DW346/white-1",
       "assets/p/DW346/white-2",
-      "assets/p/DW346/white-3",
-      "assets/p/DW346/white-4"
+      "assets/p/DW346/white-3"
      ]
     },
     {
@@ -508,7 +492,6 @@
      "images": [
       "assets/p/DW346/black-0",
       "assets/p/DW346/black-1",
-      "assets/p/DW346/black-2",
       "assets/p/DW346/black-3",
       "assets/p/DW346/black-4"
      ]
@@ -639,7 +622,6 @@
      "name": "Graphite Grey",
      "hex": "#3a3d3b",
      "images": [
-      "assets/p/S2037/graphite-grey-0",
       "assets/p/S2037/graphite-grey-1",
       "assets/p/S2037/graphite-grey-2",
       "assets/p/S2037/graphite-grey-3"
