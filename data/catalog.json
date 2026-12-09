@@ -21,7 +21,8 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/AG001/rh-black"
+      "assets/p/AG001/dk-black",
+      "assets/p/AG001/dk-black-back"
      ]
     },
     {
@@ -664,7 +665,8 @@
      "name": "Sakura Pink",
      "hex": "#f47aa6",
      "images": [
-      "assets/p/DDK017/rh-sakura-pink"
+      "assets/p/DDK017/tr-sakura-pink",
+      "assets/p/DDK017/tr-sakura-pink-back"
      ]
     },
     {
