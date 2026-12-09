@@ -58,7 +58,7 @@
      "name": "Sweet Pink",
      "hex": "#f2c3e6",
      "images": [
-      "assets/p/AG001/pa-sweet-pink",
+      "assets/p/AG001/pa2-sweet-pink",
       "assets/p/AG001/sweet-pink-0",
       "assets/p/AG001/sweet-pink-1"
      ]
@@ -97,7 +97,7 @@
      "name": "Haze Blue",
      "hex": "#9fb2d9",
      "images": [
-      "assets/p/DWX008/pa-haze-blue",
+      "assets/p/DWX008/pa2-haze-blue",
       "assets/p/DWX008/haze-blue-0"
      ]
     },
@@ -200,7 +200,7 @@
      "name": "Pale Lotus Grey",
      "hex": "#d9c3c0",
      "images": [
-      "assets/p/D19037/pa-pale-lotus-grey",
+      "assets/p/D19037/pa2-pale-lotus-grey",
       "assets/p/D19037/pale-lotus-grey-0",
       "assets/p/D19037/pale-lotus-grey-1"
      ]
@@ -283,7 +283,7 @@
      "name": "Frosted Cyan",
      "hex": "#8fb3bf",
      "images": [
-      "assets/p/DT050/pa-frosted-cyan",
+      "assets/p/DT050/pa2-frosted-cyan",
       "assets/p/DT050/frosted-cyan-0",
       "assets/p/DT050/frosted-cyan-1"
      ]
@@ -292,7 +292,7 @@
      "name": "Shimmer Blue",
      "hex": "#b9d3f0",
      "images": [
-      "assets/p/DT050/pa-shimmer-blue",
+      "assets/p/DT050/pa2-shimmer-blue",
       "assets/p/DT050/shimmer-blue-0",
       "assets/p/DT050/shimmer-blue-1"
      ]
@@ -301,7 +301,7 @@
      "name": "Shimmer Purple",
      "hex": "#c9a6d6",
      "images": [
-      "assets/p/DT050/pa-shimmer-purple",
+      "assets/p/DT050/pa2-shimmer-purple",
       "assets/p/DT050/shimmer-purple-0",
       "assets/p/DT050/shimmer-purple-1"
      ]
@@ -417,7 +417,7 @@
      "name": "Cool Blue",
      "hex": "#86d0ec",
      "images": [
-      "assets/p/DW002/pa-cool-blue",
+      "assets/p/DW002/pa2-cool-blue",
       "assets/p/DW002/cool-blue-0",
       "assets/p/DW002/cool-blue-1"
      ]
@@ -453,8 +453,8 @@
      "name": "White",
      "hex": "#f4f2ee",
      "images": [
-      "assets/p/DW346/pa-white",
-      "assets/p/DW346/pa-white-back",
+      "assets/p/DW346/pa2-white",
+      "assets/p/DW346/pa2-white-back",
       "assets/p/DW346/white-2",
       "assets/p/DW346/white-3"
      ]
@@ -463,7 +463,7 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DW346/pa-black",
+      "assets/p/DW346/pa2-black",
       "assets/p/DW346/black-1",
       "assets/p/DW346/black-3"
      ]
@@ -502,7 +502,7 @@
      "name": "Pearl White",
      "hex": "#efece4",
      "images": [
-      "assets/p/S2088/pa-pearl-white",
+      "assets/p/S2088/pa2-pearl-white",
       "assets/p/S2088/pearl-white-0",
       "assets/p/S2088/pearl-white-1"
      ]
@@ -560,7 +560,7 @@
      "name": "Sinatra Blue",
      "hex": "#6fb1ea",
      "images": [
-      "assets/p/S2037/pa-sinatra-blue",
+      "assets/p/S2037/pa2-sinatra-blue",
       "assets/p/S2037/sinatra-blue-0",
       "assets/p/S2037/sinatra-blue-1"
      ]
@@ -616,8 +616,8 @@
      "name": "Black / White",
      "hex": "#141414",
      "images": [
-      "assets/p/D25055/pa-black-white",
-      "assets/p/D25055/pa-black-white-back",
+      "assets/p/D25055/pa2-black-white",
+      "assets/p/D25055/pa2-black-white-back",
       "assets/p/D25055/black-white-0",
       "assets/p/D25055/black-white-1"
      ]
@@ -626,7 +626,7 @@
      "name": "White / Black",
      "hex": "#f4f2ee",
      "images": [
-      "assets/p/D25055/pa-white-black",
+      "assets/p/D25055/pa2-white-black",
       "assets/p/D25055/white-black-0",
       "assets/p/D25055/white-black-1"
      ]
@@ -644,7 +644,7 @@
      "name": "Sinatra Blue / White",
      "hex": "#7fb6ea",
      "images": [
-      "assets/p/D25055/pa-sinatra-blue-white",
+      "assets/p/D25055/pa2-sinatra-blue-white",
       "assets/p/D25055/sinatra-blue-white-0",
       "assets/p/D25055/sinatra-blue-white-1"
      ]
