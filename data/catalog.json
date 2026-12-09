@@ -21,7 +21,6 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/look/AG001",
       "assets/p/AG001/black-0",
       "assets/p/AG001/black-1",
       "assets/p/AG001/black-2",
@@ -97,7 +96,6 @@
      "name": "Dragon Fruit Pink",
      "hex": "#f0187f",
      "images": [
-      "assets/look/DWX008",
       "assets/p/DWX008/dragon-fruit-pink-0",
       "assets/p/DWX008/dragon-fruit-pink-1"
      ]
@@ -141,7 +139,6 @@
      "name": "Badge Blue",
      "hex": "#1e2b4a",
      "images": [
-      "assets/look/DCX011",
       "assets/p/DCX011/badge-blue-0",
       "assets/p/DCX011/badge-blue-1",
       "assets/p/DCX011/badge-blue-2",
@@ -194,7 +191,6 @@
      "name": "Moss Green",
      "hex": "#6b7559",
      "images": [
-      "assets/look/D19037",
       "assets/p/D19037/moss-green-0",
       "assets/p/D19037/moss-green-1",
       "assets/p/D19037/moss-green-2",
@@ -246,7 +242,6 @@
      "name": "Sea Green",
      "hex": "#5fae95",
      "images": [
-      "assets/look/D19108",
       "assets/p/D19108/sea-green-0",
       "assets/p/D19108/sea-green-1"
      ]
@@ -291,7 +286,6 @@
      "name": "Ink Jade Green",
      "hex": "#6f8a3a",
      "images": [
-      "assets/look/DT050",
       "assets/p/DT050/ink-jade-green-0",
       "assets/p/DT050/ink-jade-green-1",
       "assets/p/DT050/ink-jade-green-2"
@@ -350,7 +344,6 @@
      "name": "Brick Red",
      "hex": "#b5401f",
      "images": [
-      "assets/look/DT169",
       "assets/p/DT169/brick-red-0",
       "assets/p/DT169/brick-red-1",
       "assets/p/DT169/brick-red-2"
@@ -417,7 +410,6 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/look/DW002",
       "assets/p/DW002/black-0",
       "assets/p/DW002/black-1"
      ]
@@ -480,7 +472,6 @@
      "name": "White",
      "hex": "#f4f2ee",
      "images": [
-      "assets/look/DW346",
       "assets/p/DW346/white-0",
       "assets/p/DW346/white-2",
       "assets/p/DW346/white-3"
@@ -520,7 +511,6 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/look/S2088",
       "assets/p/S2088/black-0",
       "assets/p/S2088/black-1",
       "assets/p/S2088/black-2"
@@ -579,7 +569,6 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/look/S2037",
       "assets/p/S2037/black-0",
       "assets/p/S2037/black-1",
       "assets/p/S2037/black-2"
@@ -651,7 +640,6 @@
      "name": "Black / White",
      "hex": "#141414",
      "images": [
-      "assets/look/D25055",
       "assets/p/D25055/black-white-0",
       "assets/p/D25055/black-white-1",
       "assets/p/D25055/black-white-2",
@@ -711,7 +699,6 @@
      "name": "Sakura Pink",
      "hex": "#f47aa6",
      "images": [
-      "assets/look/DDK017",
       "assets/p/DDK017/sakura-pink-0",
       "assets/p/DDK017/sakura-pink-1",
       "assets/p/DDK017/sakura-pink-2",
@@ -752,7 +739,6 @@
      "name": "Sakura Pink",
      "hex": "#f47aa6",
      "images": [
-      "assets/look/DBX019",
       "assets/p/DBX019/sakura-pink-0",
       "assets/p/DBX019/sakura-pink-1",
       "assets/p/DBX019/sakura-pink-2",
