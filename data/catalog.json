@@ -343,47 +343,36 @@
      "name": "Brick Red",
      "hex": "#b5401f",
      "images": [
-      "assets/p/DT169/brick-red-0",
-      "assets/p/DT169/brick-red-1",
-      "assets/p/DT169/brick-red-2"
+      "assets/p/DT169/rh-brick-red",
+      "assets/p/DT169/rh-brick-red-back"
      ]
     },
     {
      "name": "Water Blue Grey",
      "hex": "#8fb3cf",
      "images": [
-      "assets/p/DT169/water-blue-grey-0",
-      "assets/p/DT169/water-blue-grey-2",
-      "assets/p/DT169/water-blue-grey-3",
-      "assets/p/DT169/water-blue-grey-4"
+      "assets/p/DT169/rh-water-blue-grey"
      ]
     },
     {
      "name": "Taro Purple",
      "hex": "#b48bd0",
      "images": [
-      "assets/p/DT169/taro-purple-0",
-      "assets/p/DT169/taro-purple-1",
-      "assets/p/DT169/taro-purple-2",
-      "assets/p/DT169/taro-purple-3",
-      "assets/p/DT169/taro-purple-4"
+      "assets/p/DT169/rh-taro-purple"
      ]
     },
     {
      "name": "White",
      "hex": "#f4f2ee",
      "images": [
-      "assets/p/DT169/white-0",
-      "assets/p/DT169/white-1",
-      "assets/p/DT169/white-2"
+      "assets/p/DT169/rh-white"
      ]
     },
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DT169/black-0",
-      "assets/p/DT169/black-1"
+      "assets/p/DT169/rh-black"
      ]
     }
    ],
