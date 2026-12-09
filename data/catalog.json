@@ -242,7 +242,8 @@
      "name": "Sea Green",
      "hex": "#5fae95",
      "images": [
-      "assets/p/D19108/sea-green-0"
+      "assets/look/D19108",
+      "assets/p/D19108/sea-green-1"
      ]
     },
     {
