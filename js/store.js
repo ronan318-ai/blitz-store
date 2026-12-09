@@ -185,11 +185,11 @@
 
   // ---------- hero: shop-the-look dots, placed on the photo as it is cropped ----------
   var SPOTS = [
-    { id: 'crossback-sports-bra', x: .57, y: .375 },
-    { id: 'high-rise-bike-short', x: .563, y: .56 },
-    { id: 'banded-racer-bra', x: .665, y: .37 },
-    { id: 'one-shoulder-strap-bra', x: .776, y: .37, left: true },
-    { id: 'high-rise-ankle-legging', x: .776, y: .66, left: true }
+    { id: 'banded-racer-bra', x: .534, y: .39 },
+    { id: 'high-rise-bike-short', x: .534, y: .575 },
+    { id: 'everyday-bra', x: .638, y: .415 },
+    { id: 'open-back-breeze-tank', x: .734, y: .445, left: true },
+    { id: 'sculpt-ankle-legging', x: .828, y: .68, left: true }
   ];
   var stageImg = $('#stageImg'), hsWrap = $('#hotspots');
   hsWrap.innerHTML = SPOTS.map(function (s, i) {
