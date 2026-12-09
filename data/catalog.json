@@ -21,36 +21,55 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/AG001/dk-black",
-      "assets/p/AG001/dk-black-back"
+      "assets/p/AG001/black-0",
+      "assets/p/AG001/black-1",
+      "assets/p/AG001/black-2",
+      "assets/p/AG001/black-3",
+      "assets/p/AG001/black-4"
      ]
     },
     {
      "name": "Wild Berry",
      "hex": "#a3175f",
      "images": [
-      "assets/p/AG001/rh-wild-berry"
+      "assets/p/AG001/wild-berry-0",
+      "assets/p/AG001/wild-berry-1",
+      "assets/p/AG001/wild-berry-2",
+      "assets/p/AG001/wild-berry-3",
+      "assets/p/AG001/wild-berry-4"
      ]
     },
     {
      "name": "Neon Pink",
      "hex": "#ff5fae",
      "images": [
-      "assets/p/AG001/rh-neon-pink"
+      "assets/p/AG001/neon-pink-0",
+      "assets/p/AG001/neon-pink-1",
+      "assets/p/AG001/neon-pink-2",
+      "assets/p/AG001/neon-pink-3",
+      "assets/p/AG001/neon-pink-4"
      ]
     },
     {
      "name": "Bluefin Blue",
      "hex": "#1f7f95",
      "images": [
-      "assets/p/AG001/rh-bluefin-blue"
+      "assets/p/AG001/bluefin-blue-0",
+      "assets/p/AG001/bluefin-blue-1",
+      "assets/p/AG001/bluefin-blue-2",
+      "assets/p/AG001/bluefin-blue-3",
+      "assets/p/AG001/bluefin-blue-4"
      ]
     },
     {
      "name": "Sweet Pink",
      "hex": "#f2c3e6",
      "images": [
-      "assets/p/AG001/rh-sweet-pink"
+      "assets/p/AG001/sweet-pink-0",
+      "assets/p/AG001/sweet-pink-1",
+      "assets/p/AG001/sweet-pink-2",
+      "assets/p/AG001/sweet-pink-3",
+      "assets/p/AG001/sweet-pink-4"
      ]
     }
    ],
@@ -223,21 +242,24 @@
      "name": "Sea Green",
      "hex": "#5fae95",
      "images": [
-      "assets/look/D19108"
+      "assets/look/D19108",
+      "assets/p/D19108/sea-green-0"
      ]
     },
     {
      "name": "Dusty Purple",
      "hex": "#9a93e0",
      "images": [
-      "assets/p/D19108/rh-dusty-purple"
+      "assets/p/D19108/rh-dusty-purple",
+      "assets/p/D19108/dusty-purple-0"
      ]
     },
     {
      "name": "Cement Blue",
      "hex": "#8fa6c4",
      "images": [
-      "assets/p/D19108/rh-cement-blue"
+      "assets/p/D19108/rh-cement-blue",
+      "assets/p/D19108/cement-blue-0"
      ]
     }
    ],
@@ -324,7 +346,8 @@
      "hex": "#b5401f",
      "images": [
       "assets/p/DT169/rh-brick-red",
-      "assets/p/DT169/rh-brick-red-back"
+      "assets/p/DT169/rh-brick-red-back",
+      "assets/p/DT169/brick-red-0"
      ]
     },
     {
@@ -345,14 +368,16 @@
      "name": "White",
      "hex": "#f4f2ee",
      "images": [
-      "assets/p/DT169/rh-white"
+      "assets/p/DT169/rh-white",
+      "assets/p/DT169/white-0"
      ]
     },
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DT169/rh-black"
+      "assets/p/DT169/rh-black",
+      "assets/p/DT169/black-0"
      ]
     }
    ],
@@ -665,15 +690,17 @@
      "name": "Sakura Pink",
      "hex": "#f47aa6",
      "images": [
-      "assets/p/DDK017/tr-sakura-pink",
-      "assets/p/DDK017/tr-sakura-pink-back"
+      "assets/p/DDK017/rh-sakura-pink",
+      "assets/p/DDK017/sakura-pink-1",
+      "assets/p/DDK017/sakura-pink-2"
      ]
     },
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DDK017/rh-black"
+      "assets/p/DDK017/rh-black",
+      "assets/p/DDK017/black-1"
      ]
     }
    ],
@@ -698,14 +725,16 @@
      "name": "Sakura Pink",
      "hex": "#f47aa6",
      "images": [
-      "assets/p/DBX019/rh-sakura-pink"
+      "assets/p/DBX019/rh-sakura-pink",
+      "assets/p/DBX019/sakura-pink-0"
      ]
     },
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DBX019/rh-black"
+      "assets/p/DBX019/rh-black",
+      "assets/p/DBX019/black-0"
      ]
     }
    ],
