@@ -6,7 +6,7 @@
    "id": "everyday-bra",
    "style": "AG001",
    "name": "Everyday Sports Bra",
-   "category": "Bras",
+   "category": "Sports Bras",
    "price": 44,
    "sizes": [
     "S",
@@ -81,7 +81,7 @@
    "id": "one-shoulder-strap-bra",
    "style": "DWX008",
    "name": "One-Shoulder Strap Bra",
-   "category": "Bras",
+   "category": "Sports Bras",
    "price": 46,
    "sizes": [
     "S",
@@ -383,7 +383,7 @@
    "id": "crossback-sports-bra",
    "style": "DW002",
    "name": "Crossback Sports Bra",
-   "category": "Bras",
+   "category": "Sports Bras",
    "price": 42,
    "sizes": [
     "4",
@@ -446,7 +446,7 @@
    "id": "banded-racer-bra",
    "style": "DW346",
    "name": "Banded Racer Bra",
-   "category": "Bras",
+   "category": "Sports Bras",
    "price": 44,
    "sizes": [
     "10",
