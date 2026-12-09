@@ -21,44 +21,37 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
+      "assets/p/AG001/dk2-black",
+      "assets/p/AG001/dk2-black-back",
       "assets/p/AG001/black-0",
-      "assets/p/AG001/black-1",
-      "assets/p/AG001/black-2",
-      "assets/p/AG001/black-3",
-      "assets/p/AG001/black-4"
+      "assets/p/AG001/black-1"
      ]
     },
     {
      "name": "Wild Berry",
      "hex": "#a3175f",
      "images": [
+      "assets/p/AG001/dk2-wild-berry",
       "assets/p/AG001/wild-berry-0",
-      "assets/p/AG001/wild-berry-1",
-      "assets/p/AG001/wild-berry-2",
-      "assets/p/AG001/wild-berry-3",
-      "assets/p/AG001/wild-berry-4"
+      "assets/p/AG001/wild-berry-1"
      ]
     },
     {
      "name": "Neon Pink",
      "hex": "#ff5fae",
      "images": [
+      "assets/p/AG001/dk2-neon-pink",
       "assets/p/AG001/neon-pink-0",
-      "assets/p/AG001/neon-pink-1",
-      "assets/p/AG001/neon-pink-2",
-      "assets/p/AG001/neon-pink-3",
-      "assets/p/AG001/neon-pink-4"
+      "assets/p/AG001/neon-pink-1"
      ]
     },
     {
      "name": "Bluefin Blue",
      "hex": "#1f7f95",
      "images": [
+      "assets/p/AG001/dk2-bluefin-blue",
       "assets/p/AG001/bluefin-blue-0",
-      "assets/p/AG001/bluefin-blue-1",
-      "assets/p/AG001/bluefin-blue-2",
-      "assets/p/AG001/bluefin-blue-3",
-      "assets/p/AG001/bluefin-blue-4"
+      "assets/p/AG001/bluefin-blue-1"
      ]
     },
     {
