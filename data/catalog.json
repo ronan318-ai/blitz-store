@@ -242,23 +242,21 @@
      "name": "Sea Green",
      "hex": "#5fae95",
      "images": [
-      "assets/look/D19108",
-      "assets/p/D19108/sea-green-1"
+      "assets/look/D19108"
      ]
     },
     {
      "name": "Dusty Purple",
      "hex": "#9a93e0",
      "images": [
-      "assets/p/D19108/dusty-purple-0"
+      "assets/p/D19108/rh-dusty-purple"
      ]
     },
     {
      "name": "Cement Blue",
      "hex": "#8fa6c4",
      "images": [
-      "assets/p/D19108/cement-blue-0",
-      "assets/p/D19108/cement-blue-1"
+      "assets/p/D19108/rh-cement-blue"
      ]
     }
    ],
