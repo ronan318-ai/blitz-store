@@ -707,22 +707,16 @@
      "name": "Sakura Pink",
      "hex": "#f47aa6",
      "images": [
-      "assets/p/DBX019/sakura-pink-0",
-      "assets/p/DBX019/sakura-pink-1",
-      "assets/p/DBX019/sakura-pink-2",
-      "assets/p/DBX019/sakura-pink-3",
-      "assets/p/DBX019/sakura-pink-4"
+      "assets/p/DBX019/dk4-sakura-pink",
+      "assets/p/DBX019/dk4-sakura-pink-back"
      ]
     },
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DBX019/black-0",
-      "assets/p/DBX019/black-1",
-      "assets/p/DBX019/black-2",
-      "assets/p/DBX019/black-3",
-      "assets/p/DBX019/black-4"
+      "assets/p/DBX019/dk4-black",
+      "assets/p/DBX019/dk4-black-back"
      ]
     }
    ],
