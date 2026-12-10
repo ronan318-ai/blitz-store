@@ -712,16 +712,16 @@
      "name": "Sakura Pink",
      "hex": "#f47aa6",
      "images": [
-      "assets/p/DBX019/dk5-sakura-pink",
-      "assets/p/DBX019/dk5-sakura-pink-back"
+      "assets/p/DBX019/dkc-sakura-pink",
+      "assets/p/DBX019/dkc-sakura-pink-back"
      ]
     },
     {
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DBX019/dkl-black",
-      "assets/p/DBX019/dkl-black-back"
+      "assets/p/DBX019/dkc-black",
+      "assets/p/DBX019/dkc-black-back"
      ]
     }
    ],
