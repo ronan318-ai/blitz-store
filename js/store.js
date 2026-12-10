@@ -171,6 +171,18 @@
   $('#bagBtn').addEventListener('click', function () { $('#bag').showModal(); });
   renderBag();
 
+  // ---------- checkout: hand the bag to Shopify ----------
+  $('#checkout').addEventListener('click', function () {
+    if (!bag.length || !window.BLITZ_SHOP) return;
+    var parts = [];
+    for (var i = 0; i < bag.length; i++) {
+      var l = bag[i], v = BLITZ_SHOP.v[byId[l.id].style + '|' + l.color + '|' + l.size];
+      if (!v) { toast('Sorry — ' + byId[l.id].name + ' (' + l.color + ', ' + l.size + ') is unavailable right now.'); return; }
+      parts.push(v + ':' + l.qty);
+    }
+    location.href = 'https://' + BLITZ_SHOP.domain + '/cart/' + parts.join(',');
+  });
+
   // ---------- dialogs: close buttons, backdrop click, info links ----------
   $$('dialog').forEach(function (d) {
     d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
