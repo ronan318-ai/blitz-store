@@ -21,8 +21,8 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/AG001/dk2-black",
-      "assets/p/AG001/dk2-black-back",
+      "assets/p/AG001/dkl-black",
+      "assets/p/AG001/dkl-black-back",
       "assets/p/AG001/black-0",
       "assets/p/AG001/black-1"
      ]
@@ -105,7 +105,7 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DWX008/dk-black",
+      "assets/p/DWX008/dkl-black",
       "assets/p/DWX008/black-0",
       "assets/p/DWX008/black-1"
      ]
@@ -191,7 +191,7 @@
      "name": "Pure Blue Black",
      "hex": "#2b2f36",
      "images": [
-      "assets/p/D19037/dk-pure-blue-black",
+      "assets/p/D19037/dkl-pure-blue-black",
       "assets/p/D19037/pure-blue-black-0",
       "assets/p/D19037/pure-blue-black-1"
      ]
@@ -229,6 +229,8 @@
      "hex": "#5fae95",
      "images": [
       "assets/look/D19108",
+      "assets/p/D19108/yg-sea-green-side",
+      "assets/p/D19108/yg-sea-green-back",
       "assets/p/D19108/sea-green-0"
      ]
     },
@@ -237,6 +239,8 @@
      "hex": "#9a93e0",
      "images": [
       "assets/p/D19108/rh-dusty-purple",
+      "assets/p/D19108/yg-dusty-purple-side",
+      "assets/p/D19108/yg-dusty-purple-back",
       "assets/p/D19108/dusty-purple-0"
      ]
     },
@@ -245,6 +249,8 @@
      "hex": "#8fa6c4",
      "images": [
       "assets/p/D19108/yg-cement-blue",
+      "assets/p/D19108/yg-cement-blue-side",
+      "assets/p/D19108/yg-cement-blue-back",
       "assets/p/D19108/cement-blue-0"
      ]
     }
@@ -389,8 +395,8 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DW002/dk-black",
-      "assets/p/DW002/dk-black-back",
+      "assets/p/DW002/dkl-black",
+      "assets/p/DW002/dkl-black-back",
       "assets/p/DW002/black-0",
       "assets/p/DW002/black-1"
      ]
@@ -550,7 +556,7 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/S2037/dk-black",
+      "assets/p/S2037/dkl-black",
       "assets/p/S2037/dk-black-back",
       "assets/p/S2037/black-0",
       "assets/p/S2037/black-1"
