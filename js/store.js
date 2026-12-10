@@ -213,33 +213,56 @@
   (function () {
     var F = window.BLITZ_FIT; if (!F || !F.tops.length || !F.bottoms.length) { $('#fit').hidden = true; return; }
     var stage = $('#fitStage'), topImg = $('#fitTop'), botImg = $('#fitBot'), scan = $('#fitScan');
-    var view = 'front', cur = { t: 0, b: 0 }, busy = false, lastTop = null, lastBot = null, pending = null;
+    var view = 'front', cur = { t: 0, b: 0, tc: 0, bc: 0 }, busy = false, lastTop = null, lastBot = null, pending = null;
     function railItem(kind, x, i) {
       var p = byId[x.id];
       return '<button class="ri" type="button" role="radio" aria-checked="' + (i === 0) + '" data-' + kind + '="' + i + '"><img src="' + p.colors[0].images[0] + '-sm.webp" alt="" loading="lazy"><span><b>' + esc(p.name) + '</b><span>' + money(p.price) + '</span></span></button>';
     }
     $('#railTops').innerHTML = F.tops.map(function (x, i) { return railItem('t', x, i); }).join('');
     $('#railBots').innerHTML = F.bottoms.map(function (x, i) { return railItem('b', x, i); }).join('');
+    var P = F.palette || {}, C = F.colors || {};
+    function slug(id, i) { return (P[id] || [])[i]; }
+    function colorSrc(t, b, tc, bc) {
+      var top = F.tops[t], bot = F.bottoms[b];
+      if (!tc && !bc) return null;
+      return C[top.id + ':' + slug(top.id, tc) + '|' + bot.id + ':' + slug(bot.id, bc)] || null;
+    }
+    function okColors(t, b, tc, bc) { return (!tc && !bc) || !!colorSrc(t, b, tc, bc); }
+    function dots(kind) {
+      var isT = kind === 't', p = byId[isT ? F.tops[cur.t].id : F.bottoms[cur.b].id];
+      $(isT ? '#dotsTop' : '#dotsBot').innerHTML = '<span class="dots-l">' + esc(p.name) + ' colors</span>' + p.colors.map(function (c, i) {
+        var ok = isT ? okColors(cur.t, cur.b, i, cur.bc) : okColors(cur.t, cur.b, cur.tc, i);
+        if (!ok) return '';
+        var on = i === (isT ? cur.tc : cur.bc);
+        return '<button type="button" class="dot" role="radio" aria-checked="' + on + '" data-' + kind + 'c="' + i + '" title="' + esc(c.name) + '" aria-label="' + esc(c.name) + '" style="--sw:' + (c.hex || '#999') + '"></button>';
+      }).join('');
+    }
     function summary() {
       var t = byId[F.tops[cur.t].id], b = byId[F.bottoms[cur.b].id];
-      $('#fitSum').innerHTML = '<b>' + esc(t.name) + '</b> + <b>' + esc(b.name) + '</b><span class="tot">' + money(t.price + b.price) + '</span>';
+      $('#fitSum').innerHTML = '<b>' + esc(t.name) + '</b> <span class="fine">' + esc(t.colors[cur.tc].name) + '</span> + <b>' + esc(b.name) + '</b> <span class="fine">' + esc(b.colors[cur.bc].name) + '</span><span class="tot">' + money(t.price + b.price) + '</span>';
       $('#fitSay').textContent = 'Now wearing the ' + t.name + ' with the ' + b.name + '.';
       topImg.alt = 'Model wearing the ' + t.name + ' and the ' + b.name;
       $$('#railTops .ri').forEach(function (r) { r.setAttribute('aria-checked', +r.dataset.t === cur.t); });
       $$('#railBots .ri').forEach(function (r) { r.setAttribute('aria-checked', +r.dataset.b === cur.b); });
+      dots('t'); dots('b');
+      var colored = !!(cur.tc || cur.bc);
+      $$('#fitViews [data-view]').forEach(function (x) { var off = colored && x.dataset.view !== 'front'; x.disabled = off; x.title = off ? 'Side and back show the main colors' : ''; });
     }
-    function show(t, b, instant) {
-      if (busy) { pending = [t, b]; return; } busy = true;
-      var top = F.tops[t], bot = F.bottoms[b], lk = (F.looks || {})[top.id + '|' + bot.id], combo = lk ? (lk[view] || lk.front || lk.side || lk.back) : (F.combos || {})[top.id + '|' + bot.id];
+    function show(t, b, instant, tc, bc) {
+      tc = tc || 0; bc = bc || 0;
+      if (!okColors(t, b, tc, bc)) { if (okColors(t, b, tc, 0)) bc = 0; else if (okColors(t, b, 0, bc)) tc = 0; else tc = bc = 0; }
+      if (busy) { pending = [t, b, tc, bc]; return; } busy = true;
+      if ((tc || bc) && view !== 'front') { view = 'front'; $$('#fitViews [data-view]').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.view === 'front'); }); }
+      var top = F.tops[t], bot = F.bottoms[b], lk = (F.looks || {})[top.id + '|' + bot.id], combo = colorSrc(t, b, tc, bc) || (lk ? (lk[view] || lk.front || lk.side || lk.back) : (F.combos || {})[top.id + '|' + bot.id]);
       var topSrc = combo || top.img, hem = combo ? 100 : top.hem;
       var changeTop = topSrc !== lastTop || instant, changeBot = bot.img !== lastBot && (!combo || instant);
-      cur = { t: t, b: b }; lastTop = topSrc; if (changeBot) lastBot = bot.img; summary();
+      cur = { t: t, b: b, tc: tc, bc: bc }; lastTop = topSrc; if (changeBot) lastBot = bot.img; summary();
       var jobs = [];
       if (changeBot) jobs.push(swap(botImg, bot.img, null));
       if (changeTop) jobs.push(swap(topImg, topSrc, hem));
       var from = changeTop ? 0 : hem, to = changeBot || combo ? 100 : hem;
       if (!instant) { scan.style.setProperty('--from', from + '%'); scan.style.setProperty('--to', to + '%'); scan.classList.remove('go'); void scan.offsetWidth; scan.classList.add('go'); }
-      Promise.all(jobs).then(function () { busy = false; if (pending) { var q = pending; pending = null; show(q[0], q[1]); } });
+      Promise.all(jobs).then(function () { busy = false; if (pending) { var q = pending; pending = null; show(q[0], q[1], false, q[2], q[3]); } });
       function swap(el, src, hem) {
         return new Promise(function (done) {
           var im = new Image(); im.src = src;
@@ -261,11 +284,13 @@
     F.tops.concat(F.bottoms).map(function (x) { return x.img; }).concat(Object.values(F.combos || {})).forEach(function (src) { var i = new Image(); i.src = src; });
     $('#railTops').addEventListener('click', function (e) { var r = e.target.closest('[data-t]'); if (r) show(+r.dataset.t, cur.b); });
     $('#railBots').addEventListener('click', function (e) { var r = e.target.closest('[data-b]'); if (r) show(cur.t, +r.dataset.b); });
+    $('#dotsTop').addEventListener('click', function (e) { var d = e.target.closest('[data-tc]'); if (d) show(cur.t, cur.b, false, +d.dataset.tc, cur.bc); });
+    $('#dotsBot').addEventListener('click', function (e) { var d = e.target.closest('[data-bc]'); if (d) show(cur.t, cur.b, false, cur.tc, +d.dataset.bc); });
     $$('#fitViews [data-view]').forEach(function (btn) {
       btn.addEventListener('click', function () {
         view = btn.dataset.view; lastTop = null;
         $$('#fitViews [data-view]').forEach(function (x) { x.setAttribute('aria-pressed', x === btn); });
-        show(cur.t, cur.b);
+        show(cur.t, cur.b, false, cur.tc, cur.bc);
       });
     });
     $('#fitShuffle').addEventListener('click', function () {
@@ -275,9 +300,10 @@
     // add the look: choose a size for each piece
     var look = {};
     $('#fitAdd').addEventListener('click', function () {
-      var items = [byId[F.tops[cur.t].id], byId[F.bottoms[cur.b].id]]; look = {};
-      $('#lookRows').innerHTML = items.map(function (p) {
-        return '<div class="look-line"><img src="' + p.colors[0].images[0] + '-sm.webp" alt=""><div><b>' + esc(p.name) + '</b><span class="fine">' + esc(p.colors[0].name) + ' · ' + money(p.price) + '</span>' +
+      var items = [byId[F.tops[cur.t].id], byId[F.bottoms[cur.b].id]], ci = [cur.tc, cur.bc]; look = {};
+      $('#lookRows').innerHTML = items.map(function (p, k) {
+        var col = p.colors[ci[k]] || p.colors[0];
+        return '<div class="look-line"><img src="' + col.images[0] + '-sm.webp" alt=""><div><b>' + esc(p.name) + '</b><span class="fine">' + esc(col.name) + ' · ' + money(p.price) + '</span>' +
           '<div class="sizes" role="radiogroup" aria-label="Size for ' + esc(p.name) + '">' + p.sizes.map(function (z) { return '<button type="button" role="radio" aria-checked="false" data-lp="' + p.id + '" data-ls="' + z + '">' + z + '</button>'; }).join('') + '</div></div></div>';
       }).join('');
       $('#lookErr').textContent = ''; $('#lookDlg').showModal();
@@ -290,7 +316,7 @@
     $('#lookAdd').addEventListener('click', function () {
       var ids = [F.tops[cur.t].id, F.bottoms[cur.b].id];
       if (!ids.every(function (id) { return look[id]; })) { $('#lookErr').textContent = 'Pick a size for both pieces.'; return; }
-      ids.forEach(function (id) { addToBag(byId[id], 0, look[id]); });
+      ids.forEach(function (id) { addToBag(byId[id], id === F.tops[cur.t].id ? cur.tc : id === F.bottoms[cur.b].id ? cur.bc : 0, look[id]); });
       toast('Added the look: ' + byId[ids[0]].name + ' + ' + byId[ids[1]].name);
       $('#lookDlg').close();
     });

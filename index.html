@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/store.css?v=13">
+<link rel="stylesheet" href="css/store.css?v=14">
 <script>try{if(!localStorage.getItem('blitz-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')}catch(e){}</script>
 </head>
 <body>
@@ -97,7 +97,7 @@
         <p>Mix any top with any bottom and see the whole fit before you buy it. Build yours, then match it with your teammates.</p>
       </div>
       <div class="fit-grid">
-        <div class="rail-wrap"><p class="rail-h">Tops</p><div class="rail" id="railTops" role="radiogroup" aria-label="Tops"></div></div>
+        <div class="rail-wrap"><p class="rail-h">Tops</p><div class="rail" id="railTops" role="radiogroup" aria-label="Tops"></div><div class="dots" id="dotsTop" role="radiogroup" aria-label="Top color"></div></div>
         <div class="fit-stage" id="fitStage" aria-live="polite">
           <img class="fb" id="fitBot" alt="" width="900" height="1200">
           <img class="ft" id="fitTop" alt="" width="900" height="1200">
@@ -106,7 +106,7 @@
           <p class="sr-only" id="fitSay"></p>
           <div class="fit-views" id="fitViews" role="group" aria-label="View"><button type="button" class="btn btn-glass" data-view="front" aria-pressed="true">Front</button><button type="button" class="btn btn-glass" data-view="side" aria-pressed="false">Side</button><button type="button" class="btn btn-glass" data-view="back" aria-pressed="false">Back</button></div>
         </div>
-        <div class="rail-wrap"><p class="rail-h">Bottoms</p><div class="rail" id="railBots" role="radiogroup" aria-label="Bottoms"></div></div>
+        <div class="rail-wrap"><p class="rail-h">Bottoms</p><div class="rail" id="railBots" role="radiogroup" aria-label="Bottoms"></div><div class="dots" id="dotsBot" role="radiogroup" aria-label="Bottom color"></div></div>
       </div>
       <div class="fit-bar">
         <div class="fit-sum" id="fitSum"></div>
@@ -230,7 +230,7 @@
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="data/catalog.js?v=13"></script>
-<script src="data/fit.js?v=7"></script>
-<script src="js/store.js?v=12"></script>
+<script src="data/fit.js?v=8"></script>
+<script src="js/store.js?v=13"></script>
 </body>
 </html>
