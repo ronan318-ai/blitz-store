@@ -557,7 +557,7 @@
      "hex": "#141414",
      "images": [
       "assets/p/S2037/dkl-black",
-      "assets/p/S2037/dk-black-back",
+      "assets/p/S2037/dkl-black-back",
       "assets/p/S2037/black-0",
       "assets/p/S2037/black-1"
      ]
@@ -593,7 +593,7 @@
      "name": "Graphite Grey",
      "hex": "#3a3d3b",
      "images": [
-      "assets/p/S2037/dk-graphite-grey",
+      "assets/p/S2037/dkl-graphite-grey",
       "assets/p/S2037/graphite-grey-1",
       "assets/p/S2037/graphite-grey-2"
      ]
@@ -721,8 +721,8 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/DBX019/dk5-black",
-      "assets/p/DBX019/dk5-black-back"
+      "assets/p/DBX019/dkl-black",
+      "assets/p/DBX019/dkl-black-back"
      ]
     }
    ],
