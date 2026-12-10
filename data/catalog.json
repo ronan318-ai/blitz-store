@@ -7,7 +7,7 @@
    "style": "AG001",
    "name": "Everyday Sports Bra",
    "category": "Sports Bras",
-   "price": 44,
+   "price": 38,
    "sizes": [
     "S",
     "M",
@@ -73,7 +73,7 @@
    "style": "DWX008",
    "name": "One-Shoulder Strap Bra",
    "category": "Sports Bras",
-   "price": 46,
+   "price": 38,
    "sizes": [
     "S",
     "M",
@@ -120,7 +120,7 @@
    "style": "DCX011",
    "name": "Cropped Zip Long Sleeve",
    "category": "Tops",
-   "price": 58,
+   "price": 48,
    "sizes": [
     "S",
     "M",
@@ -168,7 +168,7 @@
    "style": "D19037",
    "name": "High-Rise Ankle Legging",
    "category": "Leggings",
-   "price": 64,
+   "price": 54,
    "sizes": [
     "4",
     "6",
@@ -215,7 +215,7 @@
    "style": "D19108",
    "name": "Sculpt Ankle Legging",
    "category": "Leggings",
-   "price": 62,
+   "price": 52,
    "sizes": [
     "8",
     "10",
@@ -263,7 +263,7 @@
    "style": "DT050",
    "name": "Open-Back Breeze Tank",
    "category": "Tops",
-   "price": 36,
+   "price": 32,
    "sizes": [
     "4",
     "6",
@@ -321,7 +321,7 @@
    "style": "DT169",
    "name": "Racerback Crop Tank",
    "category": "Tops",
-   "price": 38,
+   "price": 34,
    "sizes": [
     "4",
     "6",
@@ -381,7 +381,7 @@
    "style": "DW002",
    "name": "Crossback Sports Bra",
    "category": "Sports Bras",
-   "price": 42,
+   "price": 38,
    "sizes": [
     "4",
     "6",
@@ -446,7 +446,7 @@
    "style": "DW346",
    "name": "Banded Racer Bra",
    "category": "Sports Bras",
-   "price": 44,
+   "price": 38,
    "sizes": [
     "10",
     "12"
@@ -483,7 +483,7 @@
    "style": "S2088",
    "name": "Studio Zip Jacket",
    "category": "Jackets",
-   "price": 88,
+   "price": 68,
    "sizes": [
     "4",
     "6",
@@ -540,7 +540,7 @@
    "style": "S2037",
    "name": "High-Rise Bike Short",
    "category": "Shorts",
-   "price": 38,
+   "price": 32,
    "sizes": [
     "4",
     "6",
@@ -607,7 +607,7 @@
    "style": "D25055",
    "name": "Contrast Trim Crop Tank",
    "category": "Tops",
-   "price": 40,
+   "price": 36,
    "sizes": [
     "4",
     "6",
@@ -664,7 +664,7 @@
    "style": "DDK017",
    "name": "Crossover Waist Short",
    "category": "Shorts",
-   "price": 40,
+   "price": 32,
    "sizes": [
     "S",
     "M"
@@ -700,7 +700,7 @@
    "style": "DBX019",
    "name": "Contrast Scoop Tank",
    "category": "Tops",
-   "price": 40,
+   "price": 34,
    "sizes": [
     "L",
     "XL"
