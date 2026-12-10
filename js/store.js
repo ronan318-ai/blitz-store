@@ -213,7 +213,7 @@
   (function () {
     var F = window.BLITZ_FIT; if (!F || !F.tops.length || !F.bottoms.length) { $('#fit').hidden = true; return; }
     var stage = $('#fitStage'), topImg = $('#fitTop'), botImg = $('#fitBot'), scan = $('#fitScan');
-    var cur = { t: 0, b: 0 }, busy = false, lastTop = null, lastBot = null, pending = null;
+    var view = 'front', cur = { t: 0, b: 0 }, busy = false, lastTop = null, lastBot = null, pending = null;
     function railItem(kind, x, i) {
       var p = byId[x.id];
       return '<button class="ri" type="button" role="radio" aria-checked="' + (i === 0) + '" data-' + kind + '="' + i + '"><img src="' + p.colors[0].images[0] + '-sm.webp" alt="" loading="lazy"><span><b>' + esc(p.name) + '</b><span>' + money(p.price) + '</span></span></button>';
@@ -230,7 +230,7 @@
     }
     function show(t, b, instant) {
       if (busy) { pending = [t, b]; return; } busy = true;
-      var top = F.tops[t], bot = F.bottoms[b], combo = (F.combos || {})[top.id + '|' + bot.id];
+      var top = F.tops[t], bot = F.bottoms[b], lk = (F.looks || {})[top.id + '|' + bot.id], combo = lk ? (lk[view] || lk.front || lk.side || lk.back) : (F.combos || {})[top.id + '|' + bot.id];
       var topSrc = combo || top.img, hem = combo ? 100 : top.hem;
       var changeTop = topSrc !== lastTop || instant, changeBot = bot.img !== lastBot && (!combo || instant);
       cur = { t: t, b: b }; lastTop = topSrc; if (changeBot) lastBot = bot.img; summary();
@@ -261,6 +261,13 @@
     F.tops.concat(F.bottoms).map(function (x) { return x.img; }).concat(Object.values(F.combos || {})).forEach(function (src) { var i = new Image(); i.src = src; });
     $('#railTops').addEventListener('click', function (e) { var r = e.target.closest('[data-t]'); if (r) show(+r.dataset.t, cur.b); });
     $('#railBots').addEventListener('click', function (e) { var r = e.target.closest('[data-b]'); if (r) show(cur.t, +r.dataset.b); });
+    $$('#fitViews [data-view]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        view = btn.dataset.view; lastTop = null;
+        $$('#fitViews [data-view]').forEach(function (x) { x.setAttribute('aria-pressed', x === btn); });
+        show(cur.t, cur.b);
+      });
+    });
     $('#fitShuffle').addEventListener('click', function () {
       var t, b; do { t = Math.floor(Math.random() * F.tops.length); b = Math.floor(Math.random() * F.bottoms.length); } while (t === cur.t && b === cur.b);
       show(t, b);
