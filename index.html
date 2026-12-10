@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/store.css?v=11">
+<link rel="stylesheet" href="css/store.css?v=12">
 <script>try{if(!localStorage.getItem('blitz-intro')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')}catch(e){}</script>
 </head>
 <body>
@@ -104,12 +104,12 @@
           <div class="scan" id="fitScan" aria-hidden="true"></div>
           <div class="fit-grid-fx" aria-hidden="true"></div>
           <p class="sr-only" id="fitSay"></p>
+          <div class="fit-views" id="fitViews" role="group" aria-label="View"><button type="button" class="btn btn-glass" data-view="front" aria-pressed="true">Front</button><button type="button" class="btn btn-glass" data-view="side" aria-pressed="false">Side</button><button type="button" class="btn btn-glass" data-view="back" aria-pressed="false">Back</button></div>
         </div>
         <div class="rail-wrap"><p class="rail-h">Bottoms</p><div class="rail" id="railBots" role="radiogroup" aria-label="Bottoms"></div></div>
       </div>
       <div class="fit-bar">
         <div class="fit-sum" id="fitSum"></div>
-        <div class="fit-views" id="fitViews" role="group" aria-label="View"><button type="button" class="btn btn-glass" data-view="front" aria-pressed="true">Front</button><button type="button" class="btn btn-glass" data-view="side" aria-pressed="false">Side</button><button type="button" class="btn btn-glass" data-view="back" aria-pressed="false">Back</button></div>
         <div class="fit-act">
           <button class="btn btn-glass" type="button" id="fitShuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>Shuffle</button>
           <button class="btn btn-pink" type="button" id="fitAdd">Add the look</button>
