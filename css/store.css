@@ -34,9 +34,11 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 /* notice + header */
 .notice{background:var(--ink);color:#fff;text-align:center;font-size:13px;font-weight:600;padding:9px 16px;letter-spacing:.02em}
 .top{position:sticky;top:0;z-index:30;background:rgba(247,247,245,.92);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-.top-in{display:flex;align-items:center;gap:28px;height:66px}
-.logo img{height:34px;width:auto}
-.cats{display:flex;gap:22px;margin:0 auto}
+.top-in{display:flex;align-items:center;gap:40px;height:84px}
+.logo{display:inline-flex;flex-direction:column;align-items:center;text-decoration:none;color:var(--ink)}
+.logo img{height:42px;width:auto}
+.logo span{font-size:9.5px;font-weight:800;text-transform:uppercase;letter-spacing:.62em;margin:3px -.62em 0 0;line-height:1}
+.cats{display:flex;gap:22px;margin:0 auto 0 0}
 .cats a{text-decoration:none;font-weight:600;font-size:14.5px;padding:6px 0;border-bottom:2px solid transparent}
 .cats a:hover,.cats a[aria-current=true]{border-color:var(--ink)}
 .bag-btn{position:relative;width:44px;height:44px;display:grid;place-items:center;margin-left:auto}
@@ -45,7 +47,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .bag-n:empty,.bag-n[data-n="0"]{display:none}
 .bag-btn.bump{animation:bump .45s var(--ease)}
 @keyframes bump{40%{transform:scale(1.18)}}
-@media (max-width:900px){.cats{display:none}}
+@media (max-width:900px){.cats{display:none}.top-in{height:68px}.logo img{height:34px}.logo span{font-size:8px}}
 
 /* hero: full-bleed campaign photo + shop-the-look dots */
 .hero{position:relative;background:#e7e3e0;overflow:hidden}
