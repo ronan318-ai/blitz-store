@@ -337,4 +337,4 @@ html.intro .intro-ov{display:flex;position:fixed;inset:0;z-index:999;flex-direct
 
 .look-wide{margin-top:14px}.look-wide img{aspect-ratio:16/9;object-position:50% 50%}
 .look-row2{grid-template-columns:repeat(2,1fr);margin-top:14px}
-@media (max-width:820px){.look-row2{grid-template-columns:1fr}}
+@media (max-width:820px){.look-row2{grid-template-columns:1fr}.look-wide figcaption{position:static;padding:10px}}
