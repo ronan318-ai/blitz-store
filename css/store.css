@@ -62,7 +62,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .eyebrow:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--pink)}
 .hero-h{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(64px,9vw,156px);line-height:.88;letter-spacing:-.005em}
 .hero-h span{display:inline-block;animation:rise .9s var(--ease) both}
-.hero-h span:nth-child(2){animation-delay:.08s}.hero-h span:nth-child(3){animation-delay:.16s}
+.hero-h span:nth-child(2){animation-delay:.08s}.hero-h span:nth-child(4){animation-delay:.16s}.hero-h span:nth-child(5){animation-delay:.24s}.hero-sub{font-size:clamp(17px,1.6vw,22px)}
 @keyframes rise{from{transform:translateY(40%);opacity:0}}
 .hero-sub{max-width:27em;font-size:17px;color:var(--ink-2);margin-top:20px}
 .hero-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:28px}
