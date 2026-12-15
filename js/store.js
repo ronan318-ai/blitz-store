@@ -242,6 +242,7 @@
     }
     // tops whose made-up pairings were wrong show their product page photo instead
     function sitePhoto(t, tc) { var id = F.tops[t].id; return (F.site || []).indexOf(id) < 0 ? null : byId[id].colors[tc || 0].images[0] + '.webp'; }
+    function siteBack(t, tc) { if (!sitePhoto(t, tc)) return null; var b = byId[F.tops[t].id].colors[tc || 0].images.filter(function (s) { return /-back$/.test(s); })[0]; return b ? b + '.webp' : null; }
     function okColors(t, b, tc, bc) { return !!sitePhoto(t, tc) || (!tc && !bc) || !!colorSrc(t, b, tc, bc); }
     function dots(kind) {
       var isT = kind === 't', p = byId[isT ? F.tops[cur.t].id : F.bottoms[cur.b].id];
@@ -262,14 +263,14 @@
       dots('t'); dots('b');
       var colored = !!(cur.tc || cur.bc) || !!sitePhoto(cur.t, cur.tc);
       if (sitePhoto(cur.t, cur.tc)) $('#fitSay').textContent = 'Showing the ' + t.name + ' as it looks on its product page.';
-      $$('#fitViews [data-view]').forEach(function (x) { var off = colored && x.dataset.view !== 'front'; x.disabled = off; x.title = off ? 'Side and back show the main colors' : ''; });
+      $$('#fitViews [data-view]').forEach(function (x) { var off = colored && x.dataset.view !== 'front' && !(x.dataset.view === 'back' && siteBack(cur.t, cur.tc)); x.disabled = off; x.title = off ? 'Side and back show the main colors' : ''; });
     }
     function show(t, b, instant, tc, bc) {
       tc = tc || 0; bc = bc || 0;
       if (!okColors(t, b, tc, bc)) { if (okColors(t, b, tc, 0)) bc = 0; else if (okColors(t, b, 0, bc)) tc = 0; else tc = bc = 0; }
       if (busy) { pending = [t, b, tc, bc]; return; } busy = true;
-      if ((tc || bc || sitePhoto(t, tc)) && view !== 'front') { view = 'front'; $$('#fitViews [data-view]').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.view === 'front'); }); }
-      var top = F.tops[t], bot = F.bottoms[b], lk = (F.looks || {})[top.id + '|' + bot.id], combo = sitePhoto(t, tc) || colorSrc(t, b, tc, bc) || (lk ? (lk[view] || lk.front || lk.side || lk.back) : (F.combos || {})[top.id + '|' + bot.id]);
+      if ((tc || bc || sitePhoto(t, tc)) && view !== 'front' && !(view === 'back' && siteBack(t, tc))) { view = 'front'; $$('#fitViews [data-view]').forEach(function (x) { x.setAttribute('aria-pressed', x.dataset.view === 'front'); }); }
+      var top = F.tops[t], bot = F.bottoms[b], lk = (F.looks || {})[top.id + '|' + bot.id], combo = (view === 'back' && siteBack(t, tc)) || sitePhoto(t, tc) || colorSrc(t, b, tc, bc) || (lk ? (lk[view] || lk.front || lk.side || lk.back) : (F.combos || {})[top.id + '|' + bot.id]);
       var topSrc = combo || top.img, hem = combo ? 100 : top.hem;
       var changeTop = topSrc !== lastTop || instant, changeBot = bot.img !== lastBot && (!combo || instant);
       cur = { t: t, b: b, tc: tc, bc: bc }; lastTop = topSrc; if (changeBot) lastBot = bot.img; summary();
