@@ -3,6 +3,201 @@
  "pricesAreSuggestions": true,
  "products": [
   {
+   "id": "blitz-fleece-hoodie",
+   "style": "BH001",
+   "name": "Blitz Fleece Hoodie",
+   "category": "Hoodies",
+   "price": 49,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "fabric": "Heavyweight fleece",
+   "weight": null,
+   "colors": [
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/BH001/black",
+      "assets/p/BH001/black-back",
+      "assets/p/BH001/black-detail"
+     ]
+    },
+    {
+     "name": "Cream",
+     "hex": "#efe9dc",
+     "images": [
+      "assets/p/BH001/cream",
+      "assets/p/BH001/cream-detail"
+     ]
+    },
+    {
+     "name": "Heather Grey",
+     "hex": "#c9c9c7",
+     "images": [
+      "assets/p/BH001/grey",
+      "assets/p/BH001/grey-detail"
+     ]
+    },
+    {
+     "name": "Olive",
+     "hex": "#4f5236",
+     "images": [
+      "assets/p/BH001/olive",
+      "assets/p/BH001/olive-detail"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "An oversized fleece hoodie with drop shoulders, a roomy hood and a front pocket, with the Blitz Athletic logo on the chest.",
+   "look": null
+  },
+  {
+   "id": "blitz-fleece-sweatpants",
+   "style": "BP001",
+   "name": "Blitz Fleece Sweatpants",
+   "category": "Sweat Pants",
+   "price": 49,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "fabric": "Heavyweight fleece",
+   "weight": null,
+   "colors": [
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/BP001/black",
+      "assets/p/BP001/black-detail"
+     ]
+    },
+    {
+     "name": "Cream",
+     "hex": "#efe9dc",
+     "images": [
+      "assets/p/BP001/cream",
+      "assets/p/BP001/cream-detail"
+     ]
+    },
+    {
+     "name": "Heather Grey",
+     "hex": "#c9c9c7",
+     "images": [
+      "assets/p/BP001/grey",
+      "assets/p/BP001/grey-detail"
+     ]
+    },
+    {
+     "name": "Olive",
+     "hex": "#4f5236",
+     "images": [
+      "assets/p/BP001/olive",
+      "assets/p/BP001/olive-detail"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "Relaxed fleece joggers with a drawstring waist and cuffed ankles, with the Blitz Athletic logo on the leg. Pairs with the Blitz Fleece Hoodie.",
+   "look": null
+  },
+  {
+   "id": "blitz-headband",
+   "style": "BHB01",
+   "name": "Blitz Headband",
+   "category": "Head Bands",
+   "price": 12.5,
+   "sizes": [
+    "One Size"
+   ],
+   "fabric": "Soft stretch knit",
+   "weight": null,
+   "colors": [
+    {
+     "name": "Hot Pink",
+     "hex": "#e8197a",
+     "images": [
+      "assets/p/BHB01/model-hot-pink",
+      "assets/p/BHB01/hot-pink",
+      "assets/p/BHB01/all"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/BHB01/black",
+      "assets/p/BHB01/all"
+     ]
+    },
+    {
+     "name": "White",
+     "hex": "#f4f4f4",
+     "images": [
+      "assets/p/BHB01/white",
+      "assets/p/BHB01/all"
+     ]
+    },
+    {
+     "name": "Light Pink",
+     "hex": "#f5a6c0",
+     "images": [
+      "assets/p/BHB01/light-pink",
+      "assets/p/BHB01/all"
+     ]
+    },
+    {
+     "name": "Lavender",
+     "hex": "#cbb5e6",
+     "images": [
+      "assets/p/BHB01/lavender",
+      "assets/p/BHB01/all"
+     ]
+    },
+    {
+     "name": "Red",
+     "hex": "#d61f26",
+     "images": [
+      "assets/p/BHB01/red",
+      "assets/p/BHB01/all"
+     ]
+    },
+    {
+     "name": "Coral",
+     "hex": "#f0503f",
+     "images": [
+      "assets/p/BHB01/coral",
+      "assets/p/BHB01/all"
+     ]
+    },
+    {
+     "name": "Blue",
+     "hex": "#1c7fc0",
+     "images": [
+      "assets/p/BHB01/blue",
+      "assets/p/BHB01/all"
+     ]
+    },
+    {
+     "name": "Grey",
+     "hex": "#9a9a96",
+     "images": [
+      "assets/p/BHB01/grey",
+      "assets/p/BHB01/all"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A wide stretch headband with the Blitz Athletic logo. Keeps hair back through every rep.",
+   "look": null
+  },
+  {
    "id": "everyday-bra",
    "style": "AG001",
    "name": "Everyday Sports Bra",
