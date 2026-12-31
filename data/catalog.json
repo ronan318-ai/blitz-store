@@ -22,9 +22,9 @@
      "name": "Black",
      "hex": "#141414",
      "images": [
-      "assets/p/BH001/black",
+      "assets/p/BH001/black-rh",
       "assets/p/BH001/black-back",
-      "assets/p/BH001/black-detail"
+      "assets/p/BH001/black-rh-detail"
      ]
     },
     {
