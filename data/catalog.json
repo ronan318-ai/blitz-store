@@ -59,6 +59,7 @@
   {
    "id": "blitz-fleece-sweatpants",
    "hidden": true,
+   "pair": "blitz-fleece-hoodie",
    "style": "BP001",
    "name": "Blitz Fleece Sweatpants",
    "category": "Hoodies & Sweatpants",
@@ -111,6 +112,7 @@
   },
   {
    "id": "blitz-headband",
+   "pair": "contrast-scoop-tank",
    "style": "BHB01",
    "name": "Blitz Headband",
    "category": "Head Bands",

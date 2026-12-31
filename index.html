@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/store.css?v=35">
+<link rel="stylesheet" href="css/store.css?v=36">
 <script>try{if(!localStorage.getItem('blitz-intro-2')&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('intro')}catch(e){}</script>
 </head>
 <body>
@@ -183,9 +183,9 @@
       <div class="swatches" id="pdpSwatches" role="radiogroup" aria-label="Color"></div>
       <div class="opt-row"><p class="opt-label">Size</p><button class="link sm" type="button" data-open="sizes">Size guide</button></div>
       <div class="sizes" id="pdpSizes" role="radiogroup" aria-label="Size"></div>
-      <p class="opt-label" id="pdpPair" hidden>Make it a set: <a href="#p/blitz-fleece-sweatpants"><b>Blitz Fleece Sweatpants, $49</b></a></p>
       <p class="err" id="pdpErr" role="alert"></p>
       <button class="btn btn-pink add" id="pdpAdd" type="button">Add to bag</button>
+      <a class="pair-card" id="pdpPair" hidden href="#p/blitz-fleece-sweatpants"><img id="pdpPairImg" src="assets/p/BP001/black-sm.webp" alt=""><span><small>Complete the look</small><b id="pdpPairName">Blitz Fleece Sweatpants</b><i id="pdpPairPr">$49</i></span><em>Add</em></a>
       <p class="blurb" id="pdpBlurb"></p>
       <details open><summary>Fabric &amp; fit</summary><ul id="pdpSpecs"></ul></details>
       <details><summary>Care</summary><p>Machine wash cold with like colors. Don't use fabric softener. Hang to dry.</p></details>
@@ -200,6 +200,7 @@
     <div class="bag-top"><h2 id="bagH">Your bag</h2><button class="x" type="button" data-close aria-label="Close">✕</button></div>
     <div class="bag-items" id="bagItems"></div>
     <div class="bag-foot">
+      <a class="pair-card" id="bagPair" hidden href="#p/blitz-fleece-sweatpants" data-close><img id="bagPairImg" src="assets/p/BP001/black-sm.webp" alt=""><span><small>Complete the look</small><b id="bagPairName">Blitz Fleece Sweatpants</b><i id="bagPairPr">$49</i></span><em>Add</em></a>
       <div class="sub"><span>Subtotal</span><b id="bagSub">$0</b></div>
       <button class="btn btn-pink" type="button" id="checkout">Checkout</button>
       <p class="fine">Your bag is saved on this device. Free shipping on orders of $100 or more.</p>
@@ -241,9 +242,9 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="data/catalog.js?v=24"></script>
+<script src="data/catalog.js?v=25"></script>
 <script src="data/shopify.js?v=3"></script>
 <script src="data/fit.js?v=90"></script>
-<script src="js/store.js?v=21"></script>
+<script src="js/store.js?v=22"></script>
 </body>
 </html>

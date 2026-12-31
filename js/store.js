@@ -83,6 +83,7 @@
     $('#pdpSizes').innerHTML = p.sizes.map(function (s) { return '<button type="button" role="radio" aria-checked="' + (s === sel.s) + '" data-size="' + s + '">' + s + '</button>'; }).join('');
     $('#pdpErr').textContent = '';
     var pr = p.pair && byId[p.pair]; $('#pdpPair').hidden = !pr;
+    if (pr) fillPair('pdp', pr);
     var vw = $('#pdpVideoWrap'), v = $('#pdpVideo');
     vw.hidden = !p.video;
     if (p.video) { v.src = p.video; v.play().catch(function () {}); }
@@ -138,6 +139,13 @@
   });
   pdp.addEventListener('close', function () { $('#pdpVideo').pause(); if (location.hash.indexOf('#p/') === 0) history.replaceState(null, '', location.pathname); });
 
+  function fillPair(w, pr) {
+    $('#' + w + 'Pair').hidden = !pr; if (!pr) return;
+    var c = pr.colors.filter(function (k) { return k.name === 'Black'; })[0] || pr.colors[0];
+    $('#' + w + 'Pair').href = '#p/' + pr.id; $('#' + w + 'PairImg').src = c.images[0] + '-sm.webp';
+    $('#' + w + 'PairName').textContent = pr.name; $('#' + w + 'PairPr').textContent = money(pr.price);
+  }
+
   // ---------- bag (saved on this device) ----------
   var KEY = 'blitz-bag-v1', bag = [];
   try { bag = JSON.parse(localStorage.getItem(KEY) || '[]').filter(function (l) { return byId[l.id]; }); } catch (e) { bag = []; }
@@ -161,6 +169,8 @@
         '<button class="rm" type="button" data-rm="' + i + '">Remove</button></div><span class="lp">' + money(p.price * l.qty) + '</span></div>';
     }).join('') : '<p class="empty">Your bag is empty.</p>';
     $('#bagSub').textContent = money(sub);
+    var sug = bag.map(function (l) { return byId[byId[l.id].pair]; }).filter(function (x) { return x && !bag.some(function (l) { return l.id === x.id; }); })[0];
+    fillPair('bag', sug);
   }
   $('#bagItems').addEventListener('click', function (e) {
     var q = e.target.closest('[data-q]'), r = e.target.closest('[data-rm]');
