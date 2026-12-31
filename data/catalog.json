@@ -4,6 +4,7 @@
  "products": [
   {
    "id": "blitz-fleece-hoodie",
+   "pair": "blitz-fleece-sweatpants",
    "style": "BH001",
    "name": "Blitz Fleece Hoodie",
    "category": "Hoodies & Sweatpants",
@@ -57,6 +58,7 @@
   },
   {
    "id": "blitz-fleece-sweatpants",
+   "hidden": true,
    "style": "BP001",
    "name": "Blitz Fleece Sweatpants",
    "category": "Hoodies & Sweatpants",

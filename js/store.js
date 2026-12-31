@@ -37,7 +37,7 @@
       '<div class="dots">' + dots + '</div></article>';
   }
   function renderGrid() {
-    var list = P.filter(function (p) { return current === 'all' || p.category === current; });
+    var list = P.filter(function (p) { return !p.hidden && (current === 'all' || p.category === current); });
     $('#grid').innerHTML = list.map(card).join('');
     $('#count').textContent = list.length + ' product' + (list.length === 1 ? '' : 's');
     $$('#filters button').forEach(function (b) { b.setAttribute('aria-selected', b.dataset.cat === current); });
@@ -82,6 +82,7 @@
     $('#pdpSpecs').innerHTML = '<li>' + esc(p.fabric) + '</li>' + (p.weight ? '<li>Fabric weight ' + esc(p.weight) + '</li>' : '') + '<li>Sizes ' + esc(p.sizes.join(', ')) + '</li><li>Style ' + esc(p.style) + '</li>';
     $('#pdpSizes').innerHTML = p.sizes.map(function (s) { return '<button type="button" role="radio" aria-checked="' + (s === sel.s) + '" data-size="' + s + '">' + s + '</button>'; }).join('');
     $('#pdpErr').textContent = '';
+    var pr = p.pair && byId[p.pair]; $('#pdpPair').hidden = !pr;
     var vw = $('#pdpVideoWrap'), v = $('#pdpVideo');
     vw.hidden = !p.video;
     if (p.video) { v.src = p.video; v.play().catch(function () {}); }
