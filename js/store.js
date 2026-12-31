@@ -6,14 +6,14 @@
   var money = function (n) { return '$' + n.toFixed(n % 1 ? 2 : 0); };
   var C = window.BLITZ_CATALOG, P = C.products, byId = {};
   P.forEach(function (p) { byId[p.id] = p; });
-  var CATS = ['Sports Bras', 'Leggings', 'Tops', 'Shorts', 'Jackets', 'Hoodies', 'Sweat Pants', 'Head Bands'];
+  var CATS = ['Sports Bras', 'Leggings', 'Tops', 'Shorts', 'Jackets', 'Hoodies & Sweatpants', 'Head Bands'];
   $('#yr').textContent = new Date().getFullYear();
 
   // ---------- toast ----------
   function toast(t) { var el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(function () { el.classList.remove('on'); }, 2200); }
 
   // ---------- categories ----------
-  var CAT_IMG = { 'Sports Bras': 'AG001', Leggings: 'D19037', Tops: 'DT169', Shorts: 'S2037', Jackets: 'S2088', Hoodies: 'BH001', 'Sweat Pants': 'BP001', 'Head Bands': 'BHB01' };
+  var CAT_IMG = { 'Sports Bras': 'AG001', Leggings: 'D19037', Tops: 'DT169', Shorts: 'S2037', Jackets: 'S2088', 'Hoodies & Sweatpants': 'BH001', 'Head Bands': 'BHB01' };
   $('#catRow').innerHTML = CATS.map(function (c) {
     var p = P.filter(function (x) { return x.style === CAT_IMG[c]; })[0], img = p.colors[0].images[0];
     return '<a class="cat" href="#shop" data-cat="' + c + '"><img src="' + img + '-sm.webp" alt="" loading="lazy"><span>' + c + '</span></a>';

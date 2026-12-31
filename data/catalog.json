@@ -6,7 +6,7 @@
    "id": "blitz-fleece-hoodie",
    "style": "BH001",
    "name": "Blitz Fleece Hoodie",
-   "category": "Hoodies",
+   "category": "Hoodies & Sweatpants",
    "price": 49,
    "sizes": [
     "S",
@@ -59,7 +59,7 @@
    "id": "blitz-fleece-sweatpants",
    "style": "BP001",
    "name": "Blitz Fleece Sweatpants",
-   "category": "Sweat Pants",
+   "category": "Hoodies & Sweatpants",
    "price": 49,
    "sizes": [
     "S",
