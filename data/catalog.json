@@ -19,20 +19,20 @@
    "weight": null,
    "colors": [
     {
+     "name": "Cream",
+     "hex": "#efe9dc",
+     "images": [
+      "assets/p/BH001/cream",
+      "assets/p/BH001/cream-detail"
+     ]
+    },
+    {
      "name": "Black",
      "hex": "#141414",
      "images": [
       "assets/p/BH001/black-rh",
       "assets/p/BH001/black-back",
       "assets/p/BH001/black-rh-detail"
-     ]
-    },
-    {
-     "name": "Cream",
-     "hex": "#efe9dc",
-     "images": [
-      "assets/p/BH001/cream",
-      "assets/p/BH001/cream-detail"
      ]
     },
     {
@@ -74,19 +74,19 @@
    "weight": null,
    "colors": [
     {
-     "name": "Black",
-     "hex": "#141414",
-     "images": [
-      "assets/p/BP001/black",
-      "assets/p/BP001/black-detail"
-     ]
-    },
-    {
      "name": "Cream",
      "hex": "#efe9dc",
      "images": [
       "assets/p/BP001/cream",
       "assets/p/BP001/cream-detail"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/BP001/black",
+      "assets/p/BP001/black-detail"
      ]
     },
     {
